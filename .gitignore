@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+*.sqlite3
+*.db
+.env
+.env.*
+.venv/
+venv/
+venv/*
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+# VS Code
+.vscode/
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# Build directories
+dist/
+build/
+# System files
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+# Local settings
+*.local
+# Ignore editor backups
+*~
+*.swp
+*.swo
